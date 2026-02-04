@@ -1,0 +1,26 @@
+{
+  "name": "ngm_day3",
+  "version": "1.0.0",
+  "description": "Ten: Pham Quy Gia Phuc MSSV: 2280602471",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DarkRepulser026/NGM_Day3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DarkRepulser026/NGM_Day3/issues"
+  },
+  "homepage": "https://github.com/DarkRepulser026/NGM_Day3#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "lowdb": "^7.0.1"
+  }
+}

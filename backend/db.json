@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Sample Product 1",
+      "price": 100,
+      "category": "Electronics",
+      "description": "A great electronic product.",
+      "images": ["https://via.placeholder.com/40"]
+    },
+    {
+      "id": 2,
+      "title": "Sample Product 2",
+      "price": 50,
+      "category": "Books",
+      "description": "An interesting book.",
+      "images": ["https://via.placeholder.com/40"]
+    },
+    {
+      "id": 3,
+      "title": "Sample Product 3",
+      "price": 200,
+      "category": "Clothing",
+      "description": "Stylish clothing item.",
+      "images": ["https://via.placeholder.com/40"]
+    }
+  ]
+}
